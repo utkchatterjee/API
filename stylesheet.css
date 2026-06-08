@@ -1,0 +1,33 @@
+.body{
+    margin:0;
+    padding:0;
+    background-size: cover;
+    display:flex;
+    justify-content: center;
+    align-content: center;
+    background-color: rgb(177, 126, 59);
+}
+.Fetching{
+    background-color: bisque;
+    color: brown;
+}
+.block{
+    background-color: blanchedalmond;
+    width:500px;
+    height:500px;
+    display:grid;
+    grid-template-columns: "1fr 100px";
+    grid-template-columns: "1fr 1fr";
+    color:brown;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    grid-template-areas:
+    "Quote Author";
+}
+#Quote{
+    grid-area:Quote;
+    font-size:larger;
+}
+#Author{
+    grid-area: Author;
+    font-size: large;
+}

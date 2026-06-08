@@ -1,0 +1,1 @@
+This is a performative piece with placeholder HTML and CSS, only to show JS API implementation
